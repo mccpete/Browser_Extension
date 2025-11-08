@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Gemini Premium AI",
+  "version": "1.0",
+  "description": "A simple extension that allows you to have Gemini AI Premium Chat in your browser.",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [
+    "downloads"
+  ]
+}
